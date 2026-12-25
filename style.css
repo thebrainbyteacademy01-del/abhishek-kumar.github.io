@@ -440,3 +440,25 @@ header .brand-name small { color:#94a3b8; font-size:11px; letter-spacing:.25px; 
   #home .hero-tagline{font-size:clamp(10px,1.5vw,14px);white-space:nowrap;}
 }
 @media (max-width:768px){#home .hero-content h1,#home .hero-role,#home .hero-tagline{white-space:normal;}}
+
+/* About: editorial personal introduction */
+section#about{background:#0b1528;color:#eaf2ff;padding:90px 6vw;text-align:left;}
+#about .about-wrap{max-width:1180px;margin:auto;}
+#about .about-kicker{font-size:11px;font-weight:700;letter-spacing:.13em;color:#48c8ff;display:flex;align-items:center;gap:12px;margin:0 0 18px;}
+#about .about-kicker span{width:22px;height:1px;background:#48c8ff;}
+#about h2#about-title{font-size:clamp(30px,4vw,52px);line-height:1.15;letter-spacing:-.035em;margin:0 0 24px;color:#f6f9ff;text-align:left;}
+#about h2 em{font-style:normal;color:#48c8ff;}
+#about .about-intro>p:not(.about-kicker){max-width:790px;font-size:16px;line-height:1.75;color:#b8c8de;margin:0 0 14px;}
+#about .about-pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px;}
+#about .about-card{background:#111f36;border:1px solid #263b58;border-radius:12px;padding:22px;transition:transform .2s,border-color .2s;}
+#about .about-card:hover{transform:translateY(-3px);border-color:#48c8ff;}
+#about .about-number{font-size:10px;font-weight:700;letter-spacing:.12em;color:#48c8ff;}
+#about .about-card h3{font-size:19px;color:#f5f8ff;margin:12px 0 8px;}
+#about .about-card p{font-size:14px;line-height:1.6;color:#b8c8de;margin:0 0 14px;}
+#about .about-card .about-topics{font-size:10px;letter-spacing:.04em;color:#82d7ff;margin:0;}
+#about .about-footer{display:flex;justify-content:space-between;align-items:center;gap:16px;border-top:1px solid #263b58;margin-top:30px;padding-top:20px;}
+#about .about-footer p{margin:0;color:#b8c8de;font-size:14px;}
+#about .about-footer a{color:#48c8ff;font-weight:700;text-decoration:none;white-space:nowrap;}
+#about .about-footer a:hover{text-decoration:underline;}
+@media(max-width:768px){section#about{padding:60px 6%;}#about .about-pillars{grid-template-columns:1fr;}#about .about-footer{align-items:flex-start;flex-direction:column;}}
+@media(prefers-reduced-motion:reduce){#about .about-card{transition:none;}}
