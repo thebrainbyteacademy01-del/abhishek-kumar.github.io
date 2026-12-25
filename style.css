@@ -1,216 +1,352 @@
-/* Google Font */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+/* =========================================
+   PREMIUM PORTFOLIO DESIGN
+   ========================================= */
 
-/* Global Settings */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
+/* Modern Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
 body {
-    font-family: 'Poppins', sans-serif;
-    background-color: #f5f7fa;
-    color: #222;
-    line-height: 1.7;
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
 }
 
-/* Navigation Bar */
+/* Premium Navigation */
+
 header {
-    background-color: #14213d;
+    background-color: #0b1120;
     padding: 18px 8%;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-}
-
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    border-bottom: 1px solid #263349;
 }
 
 nav h2 {
     color: #ffffff;
-    font-size: 24px;
-}
-
-nav ul {
-    display: flex;
-    list-style: none;
-    gap: 25px;
+    font-size: 22px;
+    font-weight: 700;
 }
 
 nav ul li a {
-    color: white;
-    text-decoration: none;
+    color: #cbd5e1;
     font-size: 14px;
-    transition: 0.3s;
+    font-weight: 500;
 }
 
 nav ul li a:hover {
-    color: #fca311;
+    color: #38bdf8;
 }
 
-/* Home Section */
+/* Premium Hero Section */
+
 #home {
-    min-height: 85vh;
+    min-height: 90vh;
     display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
-    text-align: center;
-    padding: 60px 10%;
-    background: linear-gradient(135deg, #14213d, #274c77);
+    padding: 80px 8%;
+
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(56, 189, 248, 0.15),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #0b1120,
+            #172554
+        );
+
     color: white;
+    text-align: left;
 }
+
+/* Two Column Layout */
+
+.hero-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+/* Badge */
+
+.hero-badge {
+    display: inline-block;
+
+    padding: 7px 15px;
+    border-radius: 50px;
+
+    color: #38bdf8;
+    background-color: rgba(56, 189, 248, 0.10);
+
+    border: 1px solid rgba(56, 189, 248, 0.30);
+
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-bottom: 25px;
+}
+
+/* Greeting */
+
+#home .hero-greeting {
+    font-size: 22px;
+    color: #cbd5e1;
+    margin-bottom: 5px;
+}
+
+/* Main Heading */
 
 #home h1 {
-    font-size: 42px;
-    margin-bottom: 15px;
-}
-
-#home h3 {
-    color: #fca311;
-    font-size: 22px;
+    font-size: clamp(36px, 5vw, 65px);
+    font-weight: 800;
+    line-height: 1.1;
     margin-bottom: 20px;
 }
 
-#home p {
-    max-width: 700px;
+#home h1 span {
+    color: #38bdf8;
+}
+
+/* Designation */
+
+#home h3 {
+    font-size: 24px;
+    color: #e2e8f0;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+/* Description */
+
+#home .hero-description {
+    max-width: 550px;
+    color: #a9b8ce;
+    font-size: 16px;
+    line-height: 1.8;
     margin-bottom: 30px;
 }
 
 /* Buttons */
-.btn {
-    display: inline-block;
-    background-color: #fca311;
-    color: #14213d;
-    padding: 12px 28px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: 600;
-    transition: 0.3s;
-}
 
-.btn:hover {
-    background-color: white;
-}
-
-/* Common Sections */
-section:not(#home) {
-    padding: 75px 10%;
-}
-
-section h2 {
-    text-align: center;
-    font-size: 30px;
-    color: #14213d;
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
     margin-bottom: 35px;
 }
 
-/* About Section */
-#about p {
-    max-width: 850px;
-    margin: auto;
-    text-align: center;
-    color: #555;
+.primary-btn {
+    display: inline-block;
+    padding: 13px 25px;
+
+    background-color: #38bdf8;
+    color: #0b1120;
+
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+
+    transition: 0.3s;
 }
 
-/* Skills Section */
-#skills {
-    background-color: #e9eef5;
+.primary-btn:hover {
+    background-color: #7dd3fc;
+    transform: translateY(-3px);
 }
 
-.skills-container {
+.secondary-btn {
+    display: inline-block;
+    padding: 12px 25px;
+
+    border: 1px solid #475569;
+    color: white;
+
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.secondary-btn:hover {
+    border-color: #38bdf8;
+    color: #38bdf8;
+}
+
+/* Technology Labels */
+
+.hero-tools {
     display: flex;
     flex-wrap: wrap;
+    gap: 10px;
+}
+
+.hero-tools span {
+    padding: 5px 12px;
+
+    color: #cbd5e1;
+    background-color: rgba(255,255,255,0.05);
+
+    border: 1px solid #334155;
+    border-radius: 6px;
+
+    font-size: 12px;
+}
+
+/* Right Side Visual */
+
+.hero-visual {
+    display: flex;
     justify-content: center;
-    gap: 18px;
+    align-items: center;
+}
+
+.analytics-card {
+    width: 100%;
+    max-width: 420px;
+    min-height: 350px;
+
+    padding: 35px;
+
+    background: linear-gradient(
+        145deg,
+        #1e293b,
+        #0f172a
+    );
+
+    border: 1px solid #334155;
+    border-radius: 24px;
+
+    box-shadow: 0 25px 60px rgba(0,0,0,0.30);
+
+    transform: rotate(-3deg);
+    transition: 0.4s;
+}
+
+.analytics-card:hover {
+    transform: rotate(0deg) translateY(-8px);
+}
+
+.card-label {
+    color: #38bdf8;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+#home .analytics-card h2 {
+    color: white;
+    text-align: left;
+    font-size: 32px;
+    line-height: 1.3;
+    margin: 20px 0 30px;
+}
+
+/* Decorative Chart */
+
+.chart-bars {
+    height: 100px;
+
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+
+    margin-bottom: 25px;
+}
+
+.chart-bars span {
+    flex: 1;
+    border-radius: 6px 6px 0 0;
+
+    background: linear-gradient(
+        to top,
+        #2563eb,
+        #38bdf8
+    );
+}
+
+.chart-bars span:nth-child(1) { height: 25%; }
+.chart-bars span:nth-child(2) { height: 45%; }
+.chart-bars span:nth-child(3) { height: 35%; }
+.chart-bars span:nth-child(4) { height: 65%; }
+.chart-bars span:nth-child(5) { height: 55%; }
+.chart-bars span:nth-child(6) { height: 90%; }
+
+#home .analytics-card p {
+    color: #94a3b8;
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Improve Existing Sections */
+
+section:not(#home) {
+    padding: 90px 10%;
+    scroll-margin-top: 100px;
+}
+
+section:not(#home) h2 {
+    font-weight: 700;
+    letter-spacing: -0.5px;
 }
 
 .skills-container div {
-    background-color: white;
-    padding: 18px 25px;
-    border-radius: 8px;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
-    font-weight: 500;
-    transition: 0.3s;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
 }
 
-.skills-container div:hover {
-    transform: translateY(-5px);
-    background-color: #14213d;
-    color: white;
-}
-
-/* Projects Section */
 .project-card {
-    background-color: white;
-    padding: 25px;
-    margin: 20px auto;
-    max-width: 800px;
-    border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
-    transition: 0.3s;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    padding: 30px;
 }
 
 .project-card:hover {
-    transform: translateY(-5px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 30px rgba(37,99,235,0.10);
 }
 
-.project-card h3 {
-    color: #274c77;
-    margin-bottom: 10px;
-}
-
-/* Contact Section */
-#contact {
-    text-align: center;
-    background-color: #e9eef5;
-}
-
-#contact p {
-    margin: 10px;
-}
-
-#contact a {
-    color: #274c77;
-    text-decoration: none;
-}
-
-/* Footer */
 footer {
-    background-color: #14213d;
-    color: white;
-    text-align: center;
-    padding: 20px;
+    background-color: #0b1120;
 }
 
-/* Mobile Responsive Design */
+/* Mobile Responsive */
+
 @media (max-width: 768px) {
 
-    nav {
-        flex-direction: column;
-        gap: 15px;
+    #home {
+        min-height: auto;
+        padding: 70px 6%;
     }
 
-    nav ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px;
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 45px;
     }
 
     #home h1 {
-        font-size: 30px;
+        font-size: 42px;
     }
 
     #home h3 {
-        font-size: 18px;
+        font-size: 19px;
+    }
+
+    .analytics-card {
+        transform: none;
+        padding: 25px;
+        min-height: auto;
     }
 
     section:not(#home) {
-        padding: 50px 6%;
+        padding: 60px 6%;
     }
+
 }
