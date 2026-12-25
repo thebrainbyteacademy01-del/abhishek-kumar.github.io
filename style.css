@@ -350,3 +350,40 @@ footer {
     }
 
 }
+
+
+/* Professional navigation — overrides the original header */
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+header { position: sticky; top: 0; z-index: 20; padding: 0; background: #0b1120; border-bottom: 1px solid #263349; }
+header nav { width: min(1200px, 84%); min-height: 74px; margin-inline: auto; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+header .brand { display: inline-flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; flex-shrink: 0; }
+header .brand-mark { display: grid; place-items: center; position: relative; width: 42px; height: 42px; border: 1px solid #31516a; border-radius: 11px; background: #14263a; color: #fff; font-size: 16px; font-weight: 800; letter-spacing: -1px; }
+header .brand-mark > span { position: absolute; right: 5px; bottom: 1px; color: #38bdf8; font-size: 19px; }
+header .brand-name { display: grid; gap: 2px; font-size: 16px; font-weight: 700; line-height: 1.2; }
+header .brand-name small { color: #94a3b8; font-size: 9px; letter-spacing: 1.2px; font-weight: 600; }
+header nav ul { display: flex; align-items: center; gap: 8px; list-style: none; margin: 0; padding: 0; }
+header nav ul li { margin: 0; padding: 0; }
+header nav ul li a { display: block; padding: 9px 13px; border-radius: 7px; color: #cbd5e1; text-decoration: none; font-size: 14px; font-weight: 500; transition: color .2s, background .2s; }
+header nav ul li a:hover, header nav ul li a:focus-visible { color: #38bdf8; background: #172b40; }
+header nav ul li:last-child a { margin-left: 8px; border: 1px solid #38bdf8; color: #7dd3fc; padding-inline: 17px; }
+header nav ul li:last-child a:hover, header nav ul li:last-child a:focus-visible { background: #38bdf8; color: #0b1120; }
+header a:focus-visible { outline: 2px solid #7dd3fc; outline-offset: 3px; }
+#home { scroll-margin-top: 85px; }
+@media (max-width: 700px) {
+    header nav { width: 92%; min-height: 60px; gap: 8px; flex-wrap: wrap; padding-block: 8px; }
+    header .brand { gap: 7px; }
+    header .brand-mark { width: 34px; height: 34px; font-size: 14px; }
+    header .brand-name { font-size: 14px; }
+    header .brand-name small { display: none; }
+    header nav ul { gap: 0; flex-wrap: wrap; }
+    header nav ul li a { padding: 7px 6px; font-size: 12px; }
+    header nav ul li:last-child a { margin-left: 2px; padding-inline: 7px; }
+}
+@media (max-width: 380px) {
+    header nav { justify-content: center; }
+    header nav ul { justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+    header nav ul li a { transition: none; }
+}
