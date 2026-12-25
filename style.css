@@ -426,3 +426,17 @@ header .brand-name small { color:#94a3b8; font-size:11px; letter-spacing:.25px; 
 #home .hero-specialties span{color:#b9c9df;font-size:12px;line-height:1.5;}
 #home .hero-buttons{margin-top:0;}
 @media(max-width:768px){#home .hero-content{max-width:100%;}#home .hero-specialties{grid-template-columns:1fr;}#home .hero-content h1{font-size:clamp(40px,10vw,60px);}#home .hero-eyebrow{font-size:10px;}}
+
+/* Keep the three hero identity lines intact on desktop; allow natural wrapping on narrow screens. */
+@media (min-width: 900px){
+  #home .hero-content{max-width:none;min-width:0;padding-left:5vw;padding-right:2vw;}
+  #home .hero-content h1{font-size:clamp(46px,5vw,76px);white-space:nowrap;letter-spacing:-.045em;}
+  #home .hero-role{font-size:clamp(18px,2.05vw,29px);white-space:nowrap;}
+  #home .hero-tagline{font-size:clamp(12px,1.55vw,21px);white-space:nowrap;letter-spacing:0;}
+}
+@media (min-width:769px) and (max-width:899px){
+  #home .hero-content h1{font-size:clamp(38px,5vw,48px);white-space:nowrap;}
+  #home .hero-role{font-size:clamp(15px,2vw,20px);white-space:nowrap;}
+  #home .hero-tagline{font-size:clamp(10px,1.5vw,14px);white-space:nowrap;}
+}
+@media (max-width:768px){#home .hero-content h1,#home .hero-role,#home .hero-tagline{white-space:normal;}}
