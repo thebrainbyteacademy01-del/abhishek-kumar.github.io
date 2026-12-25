@@ -410,3 +410,19 @@ header .brand-name small { color:#94a3b8; font-size:11px; letter-spacing:.25px; 
 #home .hero-portrait{display:flex;align-items:flex-end;justify-content:center;overflow:hidden;background:transparent;border:0;border-radius:0;box-shadow:none;}
 #home .hero-portrait img{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom;background:transparent;}
 @media(max-width:768px){#home .hero-portrait{width:100%;height:min(105vw,500px);margin:0;}}
+
+/* Personal portfolio hero editorial refresh */
+#home .hero-content{max-width:680px;position:relative;z-index:1;}
+#home .hero-eyebrow{color:#48c8ff;font-size:12px;font-weight:700;letter-spacing:.13em;margin:0 0 16px;}
+#home .hero-content h1{font-size:clamp(48px,5.5vw,82px);line-height:1.05;margin:0 0 14px;letter-spacing:-.045em;}
+#home .hero-role{color:#f2f7ff;font-size:clamp(20px,2.2vw,30px);line-height:1.3;margin:0 0 15px;font-weight:600;}
+#home .hero-role span{color:#42bdf5;}
+#home .hero-tagline{color:#48c8ff;font-size:17px;font-weight:600;margin:0 0 12px;}
+#home .hero-description{font-size:16px;line-height:1.65;margin:0 0 20px;max-width:570px;}
+#home .hero-specialties{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px;}
+#home .hero-specialties div{border-left:2px solid #42bdf5;padding:4px 0 4px 12px;}
+#home .hero-specialties strong,#home .hero-specialties span{display:block;}
+#home .hero-specialties strong{color:#f4f8ff;font-size:14px;margin-bottom:4px;}
+#home .hero-specialties span{color:#b9c9df;font-size:12px;line-height:1.5;}
+#home .hero-buttons{margin-top:0;}
+@media(max-width:768px){#home .hero-content{max-width:100%;}#home .hero-specialties{grid-template-columns:1fr;}#home .hero-content h1{font-size:clamp(40px,10vw,60px);}#home .hero-eyebrow{font-size:10px;}}
