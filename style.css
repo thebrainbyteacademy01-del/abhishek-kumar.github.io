@@ -394,3 +394,9 @@ header .brand-name { font-size:17px; white-space:nowrap; }
 header .brand-name small { color:#94a3b8; font-size:11px; letter-spacing:.25px; text-transform:none; }
 @media(max-width:700px){header .academy-logo{width:38px;height:38px;flex-basis:38px;} header .brand-name{font-size:14px;} header .brand-name small{display:block;font-size:9px;}}
 @media(max-width:380px){header .brand-name{white-space:normal;}}
+
+/* Homepage portrait */
+#home .hero-visual {display:flex;justify-content:center;align-items:center;}
+#home .hero-portrait {margin:0;width:min(100%,360px);aspect-ratio:11/12;overflow:hidden;border:1px solid #38bdf8;border-radius:32px;background:#14243b;box-shadow:0 20px 60px #02061780,0 0 30px #38bdf833;}
+#home .hero-portrait img {display:block;width:100%;height:100%;object-fit:cover;}
+@media(max-width:768px){#home .hero-portrait{width:min(85%,300px);margin:24px auto 0;}}
