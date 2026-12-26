@@ -586,3 +586,70 @@ section#contact{background:#0b1528;color:#eaf2ff;padding:90px 6vw;text-align:lef
 .site-footer .footer-bottom a{color:#48c8ff;text-decoration:none;font-size:13px;}
 @media(max-width:850px){.site-footer .footer-main{grid-template-columns:1fr 1fr;}.site-footer .footer-newsletter{grid-column:1/-1;}}
 @media(max-width:600px){.site-footer .footer-main{grid-template-columns:1fr;gap:28px;}.site-footer .footer-newsletter{grid-column:auto;}.site-footer .footer-bottom{align-items:flex-start;flex-direction:column;}}
+
+/* Responsive layout: tablet and mobile */
+html { scroll-padding-top: 80px; }
+img { max-width: 100%; }
+.mobile-menu-toggle { display:none; }
+@media (min-width:769px) and (max-width:1024px) {
+  header nav { width:92%; gap:14px; }
+  header nav ul { gap:2px; }
+  header nav ul li a { padding-inline:9px; }
+  #home .hero-content { padding:50px 4vw 50px 6vw; min-width:0; }
+  #home .hero-content h1, #home .hero-role, #home .hero-tagline { white-space:normal; }
+  #home .hero-container { grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); }
+  #home .hero-portrait img { object-position:center bottom; }
+  #about .about-pillars, #projects .projects-grid, #contact .contact-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  #contact .contact-action { grid-column:1/-1; }
+}
+@media (max-width:768px) {
+  html { scroll-padding-top:72px; }
+  header nav { width:100%; padding:10px 5%; min-height:64px; gap:12px; justify-content:space-between; }
+  header .brand { min-width:0; }
+  .mobile-nav-ready .mobile-menu-toggle { display:grid; grid-template-columns:20px auto; align-items:center; column-gap:7px; row-gap:4px; padding:10px; min-height:44px; color:#eaf2ff; background:#14263a; border:1px solid #31516a; border-radius:8px; cursor:pointer; font:inherit; font-size:12px; }
+  .mobile-menu-toggle > span:not(.mobile-menu-label) { grid-column:1; width:20px; height:2px; background:#48c8ff; border-radius:2px; }
+  .mobile-menu-toggle .mobile-menu-label { grid-column:2; grid-row:1/4; }
+  .mobile-menu-toggle:focus-visible { outline:2px solid #48c8ff; outline-offset:3px; }
+  header nav ul { width:100%; justify-content:flex-start; gap:4px; }
+  header nav ul li a { padding:10px 12px; font-size:14px; }
+  header nav ul li:last-child a { margin-left:0; padding-inline:12px; }
+  .mobile-nav-ready header nav ul { display:none; }
+  .mobile-nav-ready header nav:has(.mobile-menu-toggle[aria-expanded="true"]) ul { display:flex; }
+  #home { min-height:auto; }
+  #home .hero-container { grid-template-columns:minmax(0,1fr); }
+  #home .hero-content { padding:0 5%; }
+  #home .hero-content h1 { font-size:clamp(36px,9vw,58px); }
+  #home .hero-role { font-size:clamp(20px,5vw,26px); }
+  #home .hero-tagline { line-height:1.5; }
+  #home .hero-specialties { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  #home .hero-visual { min-width:0; }
+  #home .hero-portrait { height:clamp(300px,95vw,520px); }
+  #home .hero-portrait img { object-fit:contain; object-position:center bottom; }
+  section#about,section#skills,section#projects,section#contact { padding:56px 5%; }
+  #about .about-pillars,#skills .skills-grid,#projects .projects-grid,#contact .contact-grid { grid-template-columns:minmax(0,1fr); }
+  #about .about-card,#skills .skill-card,#projects .project-item,#contact .contact-card,#contact .contact-action { min-width:0; padding:20px; }
+  #about .about-footer a,#skills .skills-footer a,#projects .projects-footer a { white-space:normal; }
+  #contact .contact-action { grid-column:auto; }
+  .site-footer { padding-inline:5%; }
+}
+@media (max-width:480px) {
+  header .brand-name { font-size:13px; }
+  header .brand-name small { font-size:8px; }
+  #home .hero-specialties { grid-template-columns:minmax(0,1fr); }
+  #home .hero-buttons { display:grid; grid-template-columns:minmax(0,1fr); gap:10px; }
+  #home .hero-buttons a { text-align:center; min-height:48px; }
+  #home .hero-portrait { height:clamp(280px,95vw,430px); }
+  #about .about-experience { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  #about .about-stat strong { font-size:24px; }
+  #about .about-stat span { font-size:12px; }
+  .site-footer .newsletter-controls { flex-direction:column; }
+  .site-footer .newsletter-controls input,.site-footer .newsletter-controls button { width:100%; min-height:44px; }
+}
+@media (max-width:340px) {
+  header .academy-logo { width:32px;height:32px;flex-basis:32px; }
+  header .brand-name { font-size:12px; }
+  .mobile-nav-ready .mobile-menu-toggle { padding:8px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after { scroll-behavior:auto!important; transition:none!important; }
+}
