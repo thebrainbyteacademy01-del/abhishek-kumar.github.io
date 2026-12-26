@@ -534,3 +534,29 @@ section#projects{background:#0b1528;color:#eaf2ff;padding:90px 6vw;text-align:le
 @media(max-width:900px){#projects .projects-grid{grid-template-columns:1fr;}}
 @media(max-width:768px){section#projects{padding:60px 6%;}#projects .projects-footer{align-items:flex-start;flex-direction:column;}}
 @media(prefers-reduced-motion:reduce){#projects .project-item,#projects summary span{transition:none;}}
+
+/* Contact */
+section#contact{background:#0b1528;color:#eaf2ff;padding:90px 6vw;text-align:left;}
+#contact .contact-wrap{max-width:1440px;margin:auto;}
+#contact .contact-kicker{display:flex;align-items:center;gap:12px;color:#48c8ff;font-size:11px;font-weight:700;letter-spacing:.13em;margin:0 0 18px;}
+#contact .contact-kicker span{width:22px;height:1px;background:#48c8ff;}
+#contact h2{color:#f6f9ff;font-size:clamp(30px,4vw,52px);line-height:1.15;letter-spacing:-.035em;margin:0 0 18px;text-align:left;max-width:850px;}
+#contact h2 em{font-style:normal;color:#48c8ff;}
+#contact .contact-intro>p:last-child{max-width:760px;color:#b8c8de;font-size:16px;line-height:1.75;margin:0 0 32px;}
+#contact .contact-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch;}
+#contact .contact-card,#contact .contact-action{min-width:0;border:1px solid #263b58;border-radius:12px;padding:24px;background:#111f36;}
+#contact .contact-action{background:#10243c;border-color:#31536f;display:flex;flex-direction:column;align-items:flex-start;}
+#contact .contact-label{color:#48c8ff;font-size:11px;font-weight:700;letter-spacing:.09em;}
+#contact h3{font-size:22px;line-height:1.35;color:#f5f8ff;margin:16px 0 10px;}
+#contact .contact-grid p{color:#b8c8de;font-size:15px;line-height:1.65;margin:0 0 18px;}
+#contact ul{list-style:none;margin:0;padding:0;}
+#contact li{color:#b8c8de;font-size:14px;line-height:1.6;margin:8px 0;display:flex;gap:9px;}
+#contact li::before{content:'✓';color:#48c8ff;flex:none;}
+#contact .contact-button{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#48c8ff;color:#08162a;text-decoration:none;font-size:14px;font-weight:700;padding:13px 16px;border-radius:7px;width:100%;box-sizing:border-box;}
+#contact .contact-button:hover{background:#8bdeff;}
+#contact .contact-button:focus-visible{outline:2px solid #fff;outline-offset:4px;}
+#contact .contact-action .contact-note{font-size:12px;margin:12px 0 0;}
+#contact .contact-bottom{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #263b58;margin-top:30px;padding-top:20px;color:#b8c8de;font-size:13px;}
+#contact .contact-bottom span:first-child{color:#48c8ff;font-weight:700;letter-spacing:.08em;}
+@media(max-width:900px){#contact .contact-grid{grid-template-columns:1fr 1fr;}#contact .contact-action{grid-column:1/-1;}}
+@media(max-width:768px){section#contact{padding:60px 6%;}#contact .contact-grid{grid-template-columns:1fr;}#contact .contact-action{grid-column:auto;}#contact .contact-bottom{flex-direction:column;}}
