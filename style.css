@@ -475,3 +475,28 @@ section#about{background:#0b1528;color:#eaf2ff;padding:90px 6vw;text-align:left;
   #about .about-intro { width: 100%; }
   #about .about-intro > p:not(.about-kicker) { max-width: none; }
 }
+
+/* Technical skills */
+section#skills{background:#0b1528;color:#eaf2ff;padding:90px 6vw;text-align:left;}
+#skills .skills-wrap{max-width:1440px;margin:auto;}
+#skills .skills-kicker{font-size:11px;font-weight:700;letter-spacing:.13em;color:#48c8ff;display:flex;align-items:center;gap:12px;margin:0 0 18px;}
+#skills .skills-kicker span{width:22px;height:1px;background:#48c8ff;}
+#skills h2{font-size:clamp(30px,4vw,52px);line-height:1.15;letter-spacing:-.035em;margin:0 0 18px;color:#f6f9ff;text-align:left;}
+#skills h2 em{font-style:normal;color:#48c8ff;}
+#skills .skills-lead{max-width:850px;font-size:16px;line-height:1.75;color:#b8c8de;margin:0 0 32px;}
+#skills .skills-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;}
+#skills .skill-card{min-width:0;background:#111f36;border:1px solid #263b58;border-radius:12px;padding:22px;transition:transform .2s,border-color .2s;}
+#skills .skill-card:hover{transform:translateY(-3px);border-color:#48c8ff;}
+#skills .skill-icon{display:inline-grid;place-items:center;width:42px;height:42px;border:1px solid #326587;border-radius:9px;color:#48c8ff;font-size:14px;font-weight:700;}
+#skills .skill-card h3{font-size:19px;line-height:1.35;color:#f5f8ff;margin:16px 0 10px;}
+#skills .skill-card p{font-size:14px;line-height:1.6;color:#b8c8de;margin:0 0 18px;}
+#skills .skill-card ul{list-style:none;padding:0;margin:0;}
+#skills .skill-card li{font-size:13px;line-height:1.5;color:#dce9fa;margin:10px 0;padding-left:15px;position:relative;}
+#skills .skill-card li::before{content:'';position:absolute;left:0;top:.6em;width:5px;height:5px;border-radius:50%;background:#48c8ff;}
+#skills .skills-footer{display:flex;justify-content:space-between;align-items:center;gap:16px;border-top:1px solid #263b58;margin-top:30px;padding-top:20px;}
+#skills .skills-footer p{margin:0;color:#b8c8de;font-size:14px;}
+#skills .skills-footer a{color:#48c8ff;font-weight:700;text-decoration:none;white-space:nowrap;}
+#skills .skills-footer a:hover,#skills .skills-footer a:focus-visible{text-decoration:underline;}
+@media(max-width:1100px){#skills .skills-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:768px){section#skills{padding:60px 6%;}#skills .skills-grid{grid-template-columns:1fr;}#skills .skills-footer{align-items:flex-start;flex-direction:column;}}
+@media(prefers-reduced-motion:reduce){#skills .skill-card{transition:none;}}
