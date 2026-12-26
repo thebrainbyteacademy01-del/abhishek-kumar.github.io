@@ -468,3 +468,10 @@ section#about{background:#0b1528;color:#eaf2ff;padding:90px 6vw;text-align:left;
 #about .about-stat strong{display:block;color:#48c8ff;font-size:clamp(26px,3vw,38px);line-height:1.1;}
 #about .about-stat span{display:block;color:#b8c8de;font-size:13px;line-height:1.5;margin-top:5px;}
 @media(max-width:420px){#about .about-experience{grid-template-columns:1fr;}}
+
+/* About introduction: use the available desktop width without affecting mobile */
+@media (min-width: 769px) {
+  #about .about-wrap { max-width: 1440px; }
+  #about .about-intro { width: 100%; }
+  #about .about-intro > p:not(.about-kicker) { max-width: none; }
+}
