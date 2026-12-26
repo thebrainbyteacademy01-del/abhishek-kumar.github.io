@@ -16,7 +16,8 @@
         <nav>
             <a class="brand" href="#home" aria-label="The Brain Byte Academy home"><img class="academy-logo" src="assets/academy-logo.svg" alt="" width="48" height="48"><span class="brand-name">The Brain Byte Academy<small>A Complete Digital Solution</small></span></a>
 
-            <ul>
+            <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span><span class="mobile-menu-label">Menu</span></button>
+            <ul id="primary-navigation">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -195,5 +196,19 @@
         <div class="footer-bottom"><p>© 2026 Abhishek Kumar · The Brain Byte Academy. All rights reserved.</p><a href="#home">Back to top ↑</a></div>
       </div>
     </footer>
+<script>
+(() => {
+  const button = document.querySelector('.mobile-menu-toggle');
+  const menu = document.getElementById('primary-navigation');
+  if (!button || !menu) return;
+  document.documentElement.classList.add('mobile-nav-ready');
+  const close = () => { button.setAttribute('aria-expanded', 'false'); };
+  button.addEventListener('click', () => button.setAttribute('aria-expanded', String(button.getAttribute('aria-expanded') !== 'true')));
+  menu.addEventListener('click', e => { if (e.target.closest('a')) close(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && button.getAttribute('aria-expanded') === 'true') { close(); button.focus(); } });
+  document.addEventListener('click', e => { if (!menu.contains(e.target) && !button.contains(e.target)) close(); });
+  window.matchMedia('(min-width: 769px)').addEventListener('change', close);
+})();
+</script>
 </body>
 </html>
